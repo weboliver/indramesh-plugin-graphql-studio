@@ -21,11 +21,11 @@ the build checkout; the same `(declared: ...)` marker as above.
 
 | Package | Version | License |
 |---|---|---|
-| @graphiql/plugin-explorer | 5.1.3 | MIT |
-| @graphiql/react | 0.37.7 | MIT |
+| @graphiql/plugin-explorer | 5.1.5 | MIT |
+| @graphiql/react | 0.39.1 | MIT |
 | @graphiql/toolkit | 0.12.1 | MIT |
-| graphiql | 5.2.4 | MIT |
-| graphql | 16.11.0 | MIT |
+| graphiql | 5.4.0 | MIT |
+| graphql | 16.15.0 | MIT |
 | monaco-editor | 0.52.2 | MIT |
 | monaco-graphql | 1.9.0 | MIT |
 
@@ -40,19 +40,19 @@ truncated; Monaco emits its notice inside a string literal, so its line breaks a
 
 97 license/copyright marker lines, 3 distinct notice blocks, recorded baseline 97 lines.
 
-**Byte offset 236954**
+**Byte offset 238788**
 
 ```text
 /*---------------------------------------------------------------------------------------------\n *  Copyright (c) Microsoft Corporation. All rights reserved.\n *  Licensed under the MIT License. See License.txt in the project root for license information.\n *--------------------------------------------------------------------------------------------*/
 ```
 
-**Byte offset 6944966**
+**Byte offset 7025462**
 
 ```text
 /*!-----------------------------------------------------------------------------\n* Copyright (c) Microsoft Corporation. All rights reserved.\n* Version: 0.52.2(404545bded1df6ffa41ea0af4e8ddb219018c6c1)\n* Released under the MIT license\n* https://github.com/microsoft/monaco-editor/blob/main/LICENSE.txt\n*-----------------------------------------------------------------------------*/
 ```
 
-**Byte offset 7684440**
+**Byte offset 7778825**
 
 ```text
 /*!-----------------------------------------------------------\n * Copyright (c) Microsoft Corporation. All rights reserved.\n * Version: 0.52.2(404545bded1df6ffa41ea0af4e8ddb219018c6c1)\n * Released under the MIT license\n * https://github.com/microsoft/vscode/blob/main/LICENSE.txt\n *-----------------------------------------------------------*/
