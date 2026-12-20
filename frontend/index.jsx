@@ -114,12 +114,16 @@ function StudioHeavyEditor({ initialDocument }) {
     }
   }, [])
 
+  // The editor runs in its own React root, which must not be unmounted
+  // synchronously while the host is still committing this page's unmount.
   useEffect(
     () => () => {
-      teardown()
+      const controller = controllerRef.current
+      controllerRef.current = null
       machine.reset()
+      if (controller) queueMicrotask(() => controller.unmount())
     },
-    [machine, teardown],
+    [machine],
   )
 
   // D-15: live queries run as the calling user against `/api/v1/graphql` (the
@@ -150,7 +154,11 @@ function StudioHeavyEditor({ initialDocument }) {
       machine.moduleLoadFailed(generation)
       return
     }
-    const controller = mount(containerRef.current, {
+    // The page can be left before its unmount cleanup resets the machine; the
+    // detached mount point is the signal then.
+    const container = containerRef.current
+    if (!container) return
+    const controller = mount(container, {
       pluginName: PLUGIN_NAME,
       fetcher,
       labels: {

@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-17
+
+### Changed
+
+- **Editor dependencies** — GraphiQL moves from 5.2.4 to 5.4.0 with `@graphiql/react` 0.39.1 (coupled pair bump), `@graphiql/plugin-explorer` from 5.1.3 to 5.1.5 and `graphql` from 16.11.0 to 16.15.0. The editor bundle was rebuilt.
+
+### Security
+
+- The DOMPurify copy embedded in the editor bundle moves from 3.4.17 to 3.5.1 (GHSA-qm7q-q8h9-jg8q, GHSA-hrxw-jjj6-2g2j, `SAFE_FOR_TEMPLATES` bypasses). The editor does not use `SAFE_FOR_TEMPLATES`; the update follows the advisories anyway.
+
+### Added
+
+- Spanish, French and Portuguese interface texts. The catalogues were already in the source and now reach the browser with the rebuilt bundle.
+
+### Fixed
+
+- Leaving the studio page while the editor is still loading no longer throws `mountStudioEditor requires a container element`.
+- Leaving the studio page no longer logs React's warning about unmounting a root while React is still rendering.
+
 ## [1.0.1] - 2026-11-09
 
 ### Changed
